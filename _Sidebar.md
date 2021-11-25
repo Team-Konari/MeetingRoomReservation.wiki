@@ -9,7 +9,7 @@
 <hr/>
 <h3>팀 규칙</h3>
 <ul>
-<li><a href="https://github.com/Team-Konari/MeetingRoomReservation/wiki/Branch,-Commit,-PR-Convention">팀 규칙</a></li>
+<li><a href="https://github.com/Team-Konari/MeetingRoomReservation/wiki/Branch,-Commit,-PR-Convention">Branch, Commit, PR Convention</a></li>
 </ul>
 <hr/>
 <h3>참고자료</h3>
