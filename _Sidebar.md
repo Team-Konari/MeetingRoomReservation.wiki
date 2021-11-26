@@ -13,3 +13,6 @@
 </ul>
 <hr/>
 <h3>참고자료</h3>
+<ul>
+<li><a href="https://github.com/Team-Konari/MeetingRoomReservation/wiki/Reference">Reference</a></li>
+</ul>
