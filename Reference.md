@@ -1,1 +1,1 @@
-📗 [gitmoji](https://gitmoji.dev/): 사용할 이모지 표준화
+📗 [gitmoji](https://gitmoji.dev/) 사용할 이모지 표준화
